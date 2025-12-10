@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/lateral_opcion1"
+        android:title="Perfil"
+        android:icon="@drawable/outline_account_circle_24" />
+
+    <item
+        android:id="@+id/latelar_opcion2"
+        android:title="Gestion de Usuarios"
+        android:icon="@drawable/outline_action_key_24" />
+
+    <item
+        android:id="@+id/lateral_opcion3"
+        android:title="Gestion de Materias"
+        android:icon="@drawable/outline_collections_bookmark" />
+
+    <item
+        android:id="@+id/lateral_opcion4"
+        android:title="Gestion de Docentes"
+        android:icon="@drawable/outline_admin_panel_settings_24" />
+
+    <!-- NEW: Riesgo (students at-risk) -->
+    <item
+        android:id="@+id/lateral_riesgo"
+        android:title="Estudiantes en Riesgo"
+        android:icon="@drawable/outline_add_moderator_24" />
+
+    <item
+        android:id="@+id/lateral_graficar"
+        android:title="Graficacion"
+        android:icon="@drawable/outline_add_moderator_24" />
+
+    <item
+        android:id="@+id/lateral_opcion6"
+        android:visible="false"
+        android:title="Estudiante en Riesgo"
+        android:icon="@drawable/ic_entrar" />
+
+    <item
+        android:id="@+id/lateral_opcion5"
+        android:title="Acerca de"
+        android:icon="@drawable/ic_entrar" />
+
+    <item
+        android:id="@+id/lateral_opcion7"
+        android:title="Salir"
+        android:icon="@drawable/ic_entrar" />
+
+</menu>

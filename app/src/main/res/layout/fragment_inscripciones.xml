@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/inscripciones_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#063B59">
+
+    <!-- Top title bar (centered title) -->
+    <LinearLayout
+        android:id="@+id/insc_topbar"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/insc_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inscripciones"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+
+    <!-- Big rounded content card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_container_insc"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/insc_topbar"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="-18dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="28dp"
+        app:cardUseCompatPadding="true"
+        app:cardElevation="4dp"
+        android:backgroundTint="#F3EDE4">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp">
+
+
+
+            <!-- SwipeRefresh wraps the RecyclerView so user can pull-to-refresh -->
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:id="@+id/insc_swipe_refresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="80dp">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_inscripciones"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:paddingBottom="12dp" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+            <!-- Progress while loading -->
+            <ProgressBar
+                android:id="@+id/progress_inscripciones"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_centerInParent="true"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- Empty-state text -->
+            <TextView
+                android:id="@+id/tv_empty_inscripciones"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No hay inscripciones"
+                android:textColor="#6E918F"
+                android:textSize="14sp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="32dp"
+                android:visibility="gone"/>
+
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

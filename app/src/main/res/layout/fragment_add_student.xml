@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_add_student"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#063B59">
+
+    <!-- Top header -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingTop="20dp">
+
+        <TextView
+            android:id="@+id/title_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar Nuevo Estudiante"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/subtitle_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registre un nuevo Estudiante"
+            android:textColor="#CFE3EA"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+
+    <!-- White card container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_container"
+        android:layout_below="@id/header"
+        android:layout_marginTop="6dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="8dp"
+        app:cardUseCompatPadding="true"
+        android:backgroundTint="#FFFFFF">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="18dp"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- ID Estudiante (read-only) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ID Estudiante:"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_id_estudiante"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="0"
+                        android:inputType="number"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Matricula -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Matrícula:"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_matricula"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Ingrese la matrícula (solo números)"
+                        android:inputType="number"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Nombre -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre(s):"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_nombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Nombre(s)"
+                        android:inputType="textPersonName"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Apellido Paterno (APP) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Apellido Paterno (APP):"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_app"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Apellido Paterno"
+                        android:inputType="textPersonName"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Apellido Materno (APM) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Apellido Materno (APM):"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_apm"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Apellido Materno"
+                        android:inputType="textPersonName"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <!-- Correo -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Correo:"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_correo"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="ejemplo@itsoeh.edu.mx"
+                        android:inputType="textEmailAddress"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Contraseña -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contraseña:"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#000000" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    app:boxBackgroundMode="outline">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_password"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Contraseña"
+                        android:inputType="textPassword"
+                        android:paddingLeft="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Estado & Genero (side-by-side) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginTop="12dp">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        app:boxBackgroundMode="outline"
+                        android:layout_marginEnd="6dp">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/input_estado"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:hint="Estado (1=Activo)"
+                            android:inputType="number"
+                            android:paddingLeft="12dp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        app:boxBackgroundMode="outline"
+                        android:layout_marginStart="6dp">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/input_genero"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:hint="Género (1=M,2=F)"
+                            android:inputType="number"
+                            android:paddingLeft="12dp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <!-- Add button -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/btn_add_student"
+                    android:layout_width="200dp"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="6dp">
+
+                    <TextView
+                        android:id="@+id/label_add"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="Agregar"
+                        android:textColor="#FFFFFF"
+                        android:background="#14B9C2"
+                        android:textStyle="bold" />
+                </androidx.cardview.widget.CardView>
+
+                <!-- small spacer bottom -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

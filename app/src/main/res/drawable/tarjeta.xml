@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo con degradado lineal -->
+    <gradient
+        android:type="linear"
+        android:startColor="#3F51B5"
+        android:endColor="#101D68"
+        android:angle="90"/>
+
+    <!-- Bordes redondeados en todas las esquinas -->
+    <corners android:radius="16dp"/>
+
+    <!-- Borde alrededor -->
+    <stroke
+        android:width="2dp"
+        android:color="#0288D1"/>
+
+    <!-- Padding opcional -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+</shape>

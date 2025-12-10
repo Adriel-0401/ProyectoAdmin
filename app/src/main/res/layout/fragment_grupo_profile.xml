@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_group_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#063B59">
+
+    <!-- Top title bar -->
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/header_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de\nGrupos"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+
+    <!-- Big rounded content card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/content_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_bar"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="-18dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="28dp"
+        app:cardUseCompatPadding="true"
+        app:cardElevation="6dp"
+        android:backgroundTint="#F3EDE4">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="28dp"
+            android:paddingBottom="24dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp">
+
+            <!-- Content area below avatar -->
+            <ScrollView
+                android:id="@+id/scroll_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below= "@id/avatar_container"
+                android:layout_marginTop="12dp"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="16dp">
+
+                    <!-- ID Grupo -->
+                    <TextView
+                        android:id="@+id/label_id_grupo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ID Grupo:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="6dp" />
+
+                    <TextView
+                        android:id="@+id/tv_id_grupo"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text="0"
+                        android:textColor="#333333" />
+
+                    <!-- Clave -->
+                    <TextView
+                        android:id="@+id/label_clave"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Clave:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <EditText
+                        android:id="@+id/et_clave"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:hint="Clave del grupo"
+                        android:textColor="#333333" />
+
+                    <!-- Periodo -->
+                    <TextView
+                        android:id="@+id/label_periodo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Periodo:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <EditText
+                        android:id="@+id/et_periodo"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:hint="Periodo (ej. Ago-Dic 25)"
+                        android:textColor="#333333" />
+
+                    <!-- Asignatura -->
+                    <TextView
+                        android:id="@+id/label_asignatura"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Asignatura:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <EditText
+                        android:id="@+id/et_asignatura"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:minLines="1"
+                        android:maxLines="3"
+                        android:background="@drawable/bg_input"
+                        android:hint="Nombre de la asignatura"
+                        android:textColor="#333333" />
+
+                    <!-- Carrera -->
+                    <TextView
+                        android:id="@+id/label_carrera"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Carrera:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <EditText
+                        android:id="@+id/et_carrera"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:minLines="1"
+                        android:maxLines="2"
+                        android:background="@drawable/bg_input"
+                        android:hint="Nombre de la carrera"
+                        android:textColor="#333333" />
+
+                    <!-- Horario -->
+                    <TextView
+                        android:id="@+id/label_horario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Horario:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <EditText
+                        android:id="@+id/et_horario"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:minLines="1"
+                        android:maxLines="3"
+                        android:background="@drawable/bg_input"
+                        android:hint="Ej. Lun: 7:00-9:00; Mar: 11:00-13:00"
+                        android:textColor="#333333" />
+
+                    <!-- Inscripciones (readonly) -->
+                    <TextView
+                        android:id="@+id/label_inscripciones"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Inscripciones:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_inscripciones"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text="0"
+                        android:textColor="#333333" />
+
+                    <!-- Spacer -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp" />
+
+                    <!-- Buttons row: Editar (visible in view mode) | Guardar (visible in edit mode) | Ver Inscripciones -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:weightSum="3">
+
+                        <Button
+                            android:id="@+id/btn_editar_grupo"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/btn_teal"
+                            android:text="Editar"
+                            android:textColor="#FFFFFF" />
+
+
+                        <Button
+                            android:id="@+id/btn_ver_inscripciones"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/btn_teal"
+                            android:text="Ver Inscripciones"
+                            android:textColor="#FFFFFF" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

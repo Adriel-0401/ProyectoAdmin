@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_docente_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#063B59">
+
+    <!-- Top title bar -->
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/header_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de\nDocentes"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+
+    <!-- Big rounded content card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/content_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_bar"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="-18dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="28dp"
+        app:cardUseCompatPadding="true"
+        app:cardElevation="6dp"
+        android:backgroundTint="#F3EDE4">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="28dp"
+            android:paddingBottom="24dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp">
+
+            <!-- Avatar (circle) -->
+            <FrameLayout
+                android:id="@+id/avatar_container"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/circle_avatar_bg"
+                android:padding="12dp">
+
+                <ImageView
+                    android:id="@+id/student_avatar"
+                    android:layout_width="84dp"
+                    android:layout_height="84dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_usuario"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="avatar" />
+            </FrameLayout>
+
+            <!-- Content area below avatar -->
+            <ScrollView
+                android:id="@+id/scroll_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/avatar_container"
+                android:layout_marginTop="12dp"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="16dp">
+
+                    <!-- ID Docente -->
+                    <TextView
+                        android:id="@+id/label_id_estudiante"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ID Docente:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="6dp" />
+
+                    <TextView
+                        android:id="@+id/tv_id_estudiante"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Número (docente) -->
+                    <TextView
+                        android:id="@+id/label_matricula"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Número:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_matricula"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Nombre -->
+                    <TextView
+                        android:id="@+id/label_nombre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nombre(s):"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_nombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Apellido Paterno (APP) -->
+                    <TextView
+                        android:id="@+id/label_app"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Apellido Paterno (APP):"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_app"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Apellido Materno (APM) -->
+                    <TextView
+                        android:id="@+id/label_apm"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Apellido Materno (APM):"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_apm"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Grado (nuevo) -->
+                    <TextView
+                        android:id="@+id/label_grado"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Grado:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_grado"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text="--"
+                        android:textColor="#333333" />
+
+                    <!-- Correo -->
+                    <TextView
+                        android:id="@+id/label_correo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Correo:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_correo"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Contraseña (masked display) -->
+                    <TextView
+                        android:id="@+id/label_password"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Contraseña:"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_password"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="6dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_input"
+                        android:text=""
+                        android:textColor="#333333" />
+
+                    <!-- Estado & Genero row -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="12dp"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/label_estado"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Estado:"
+                                android:textStyle="bold"
+                                android:textColor="#000" />
+
+                            <TextView
+                                android:id="@+id/tv_estado"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_marginTop="6dp"
+                                android:paddingStart="10dp"
+                                android:paddingEnd="10dp"
+                                android:gravity="center_vertical"
+                                android:background="@drawable/bg_input"
+                                android:text="Activo"
+                                android:textColor="#333333" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginStart="8dp">
+
+                            <TextView
+                                android:id="@+id/label_genero"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Género:"
+                                android:textStyle="bold"
+                                android:textColor="#000" />
+
+                            <TextView
+                                android:id="@+id/tv_genero"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_marginTop="6dp"
+                                android:paddingStart="10dp"
+                                android:paddingEnd="10dp"
+                                android:gravity="center_vertical"
+                                android:background="@drawable/bg_input"
+                                android:text="Masculino"
+                                android:textColor="#333333" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Spacer -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp" />
+
+                    <!-- Edit button centered -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center">
+
+                        <Button
+                            android:id="@+id/btn_edit_student"
+                            android:layout_width="160dp"
+                            android:layout_height="44dp"
+                            android:text="Editar"
+                            android:textColor="#FFFFFF"
+                            android:background="@drawable/btn_teal"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

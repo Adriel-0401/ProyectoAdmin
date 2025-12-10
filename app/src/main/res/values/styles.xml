@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme (MaterialComponents parent required for TextInputLayout/MaterialButton etc.) -->
+    <style name="Theme.ISICheck" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colors (adjust to match your design) -->
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#80DEEA</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Status bar (API 21+) -->
+        <item name="android:statusBarColor">#0D47A1</item>
+
+        <!-- Ensure Material components pick material styles -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+        <item name="textAppearanceButton">@style/TextAppearance.MaterialComponents.Button</item>
+
+        <!-- If you use AppCompat widgets as well, these are safe -->
+        <item name="android:windowMinWidthMajor">320dp</item>
+        <item name="android:windowMinWidthMinor">320dp</item>
+    </style>
+
+    <!-- Keep your custom text styles (unchanged, merged) -->
+    <style name="titulos_grandes">
+        <item name="android:textSize">40sp</item>
+        <item name="android:fontFamily">@font/roboto_bold</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="titulos_medianos">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/roboto_bold</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="textos_pequenios">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/roboto_light</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="texto_botones">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/roboto_black</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_margin">10dp</item>
+    </style>
+
+    <style name="artesania">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/artesania</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_margin">10dp</item>
+    </style>
+
+    <style name="roboto_light">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/roboto_light</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_margin">10dp</item>
+    </style>
+
+</resources>

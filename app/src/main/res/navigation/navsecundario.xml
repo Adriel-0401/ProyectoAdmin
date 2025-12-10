@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navsecundario"
+    app:startDestination="@id/opcion1">
+    <fragment
+        android:id="@+id/opcion1"
+        android:name="com.itsoeh.ppjason.menulateraldocente.Opcion1"
+        android:label="fragment_opcion1"
+        tools:layout="@layout/fragment_opcion1" />
+    <fragment
+        android:id="@+id/opcion3"
+        android:name="com.itsoeh.ppjason.menulateraldocente.Opcion3"
+        android:label="fragment_opcion3"
+        tools:layout="@layout/fragment_opcion3" >
+        <action
+            android:id="@+id/action_opcion3_to_grupoProfileFragment"
+            app:destination="@id/grupoProfileFragment" />
+        <action
+            android:id="@+id/action_opcion3_to_addGrupoFragment"
+            app:destination="@id/addGrupoFragment" />
+        <action
+            android:id="@+id/action_opcion3_to_inscripcionesFragment"
+            app:destination="@id/inscripcionesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/opcion2"
+        android:name="com.itsoeh.ppjason.menulateraldocente.Opcion2"
+        android:label="fragment_opcion2"
+        tools:layout="@layout/fragment_opcion2" >
+        <action
+            android:id="@+id/action_opcion2_to_addStudentFragment"
+            app:destination="@id/addStudentFragment" />
+        <action
+            android:id="@+id/action_opcion2_to_studentProfileFragment"
+            app:destination="@id/studentProfileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/opcion4"
+        android:name="com.itsoeh.ppjason.menulateraldocente.Opcion4"
+        android:label="fragment_opcion4"
+        tools:layout="@layout/fragment_opcion4" >
+        <action
+            android:id="@+id/action_opcion4_to_docenteProfileFragment"
+            app:destination="@id/docenteProfileFragment" />
+        <action
+            android:id="@+id/action_opcion4_to_addDocenteFragment"
+            app:destination="@id/addDocenteFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/opcion6"
+        android:name="com.itsoeh.ppjason.menulateraldocente.Opcion6"
+        android:label="fragment_opcion6"
+        tools:layout="@layout/fragment_opcion6" />
+    <fragment
+        android:id="@+id/addStudentFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.AddStudentFragment"
+        android:label="fragment_add_student"
+        tools:layout="@layout/fragment_add_student" >
+        <action
+            android:id="@+id/action_addStudentFragment_to_opcion2"
+            app:destination="@id/opcion2" />
+    </fragment>
+    <fragment
+        android:id="@+id/studentProfileFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.StudentProfileFragment"
+        android:label="fragment_student_profile"
+        tools:layout="@layout/fragment_student_profile" />
+    <fragment
+        android:id="@+id/addDocenteFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.AddDocenteFragment"
+        android:label="fragment_add_docente"
+        tools:layout="@layout/fragment_add_docente" >
+        <action
+            android:id="@+id/action_addDocenteFragment_to_opcion4"
+            app:destination="@id/opcion4" />
+    </fragment>
+    <fragment
+        android:id="@+id/docenteProfileFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.DocenteProfileFragment"
+        android:label="fragment_docente_profile"
+        tools:layout="@layout/fragment_docente_profile" />
+    <fragment
+        android:id="@+id/grupoProfileFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.GrupoProfileFragment"
+        android:label="fragment_grupo_profile"
+        tools:layout="@layout/fragment_grupo_profile" >
+        <action
+            android:id="@+id/action_grupoProfileFragment_to_inscripcionesFragment"
+            app:destination="@id/inscripcionesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addGrupoFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.AddGrupoFragment"
+        android:label="fragment_add_grupo"
+        tools:layout="@layout/fragment_add_grupo" >
+        <action
+            android:id="@+id/action_addGrupoFragment_to_opcion3"
+            app:destination="@id/opcion3" />
+    </fragment>
+    <fragment
+        android:id="@+id/inscripcionesFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.InscripcionesFragment"
+        android:label="fragment_inscripciones"
+        tools:layout="@layout/fragment_inscripciones" >
+        <action
+            android:id="@+id/action_inscripcionesFragment_to_grupoProfileFragment"
+            app:destination="@id/grupoProfileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/riesgoFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.RiesgoFragment"
+        android:label="fragment_riesgo"
+        tools:layout="@layout/fragment_riesgo" />
+    <fragment
+        android:id="@+id/graficasFragment"
+        android:name="com.itsoeh.ppjason.menulateraldocente.GraficasFragment"
+        android:label="fragment_graficas"
+        tools:layout="@layout/fragment_graficas" />
+</navigation>
